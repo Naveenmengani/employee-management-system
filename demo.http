@@ -1,0 +1,16 @@
+@base = http://127.0.0.1:8082/api/employees
+
+### Create
+POST {{base}}
+Content-Type: application/json
+
+{
+  "name": "Asha Rao",
+  "salary": 32000
+}
+
+### List
+GET {{base}}
+
+### Look up the first record
+GET {{base}}/1
